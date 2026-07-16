@@ -38,3 +38,17 @@
 - Click "Delete" button
 - Confirm deletion
 - Expected: Contact removed from list
+
+### TC3: Edit Contact Name
+- Select a contact from list
+- Click "Edit" button
+- Change name field
+- Click Save
+- Expected: Contact name updated in list
+
+### TC4: Edit Contact Email
+- Select a contact from list
+- Click "Edit" button
+- Change email field
+- Click Save
+- Expected: Contact email updated in list
