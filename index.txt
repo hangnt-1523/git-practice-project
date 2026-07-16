@@ -57,3 +57,10 @@
 - Navigate to Contacts page
 - Expected: Display all saved contacts
 - Verify name, email, phone showing correctly
+
+### TC6: Edit Contact Phone
+- Select a contact from list
+- Click "Edit" button
+- Change phone field
+- Click Save
+- Expected: Contact phone updated in list
