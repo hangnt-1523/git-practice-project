@@ -18,7 +18,7 @@
 ### TC4: Empty Fields
 - Leave username and password empty
 - Click Login
-- Expected: Show error "Email and password must not be left blank."
+- Expected: Show error "Please fill in your email and password."
 
 ### TC5: SQL Injection
 - Enter ' OR '1'='1 in username
