@@ -1,0 +1,26 @@
+## Login Test Cases
+
+### TC1: Valid Username & Password
+- Enter correct username and password
+- Click Login
+- Expected: Go to home page
+
+### TC2: Wrong Password
+- Enter correct username and wrong password
+- Click Login
+- Expected: Show error message
+
+### TC3: Wrong Username
+- Enter wrong username and any password
+- Click Login
+- Expected: Show error message
+
+### TC4: Empty Fields
+- Leave username and password empty
+- Click Login
+- Expected: Show error "Please fill all fields"
+
+### TC5: SQL Injection
+- Enter ' OR '1'='1 in username
+- Click Login
+- Expected: Show error, no database leak
