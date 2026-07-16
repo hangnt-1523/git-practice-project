@@ -24,3 +24,43 @@
 - Enter ' OR '1'='1 in username
 - Click Login
 - Expected: Show error, no database leak
+
+## Contact Test Cases
+
+### TC1: Add New Contact
+- Click "Add Contact" button
+- Fill name, email, phone
+- Click Save
+- Expected: Contact saved and shows in list
+
+### TC2: Delete Contact
+- Select a contact from list
+- Click "Delete" button
+- Confirm deletion
+- Expected: Contact removed from list
+
+### TC3: Edit Contact Name
+- Select a contact from list
+- Click "Edit" button
+- Change name field
+- Click Save
+- Expected: Contact name updated in list
+
+### TC4: Edit Contact Email
+- Select a contact from list
+- Click "Edit" button
+- Change email field
+- Click Save
+- Expected: Contact email updated in list
+
+### TC5: List All Contacts
+- Navigate to Contacts page
+- Expected: Display all saved contacts
+- Verify name, email, phone showing correctly
+
+### TC6: Edit Contact Phone
+- Select a contact from list
+- Click "Edit" button
+- Change phone field
+- Click Save
+- Expected: Contact phone updated in list
